@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ivan Carmona · Desarrollador backend & ciberseguridad</title>
+  <meta name="description" content="Portfolio de Ivan Carmona: desarrollador junior (DAM) con experiencia en Java/Spring Boot, microservicios, AWS y writeups de pentesting.">
+  <meta property="og:title" content="Ivan Carmona · Portfolio">
+  <meta property="og:description" content="Backend Java/Spring Boot, Flutter, AWS y writeups de ciberseguridad.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦙</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><span class="prompt">&gt;_</span> guanaco1710</a>
+    <nav>
+      <a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
+      <a href="#writeups">Writeups</a>
+      <a href="#experiencia" data-es="Experiencia" data-en="Experience">Experiencia</a>
+      <a href="#skills">Skills</a>
+      <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      <button id="lang" class="lang" aria-label="Cambiar idioma / Change language">EN</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow mono" data-es="Alzira, Valencia · España" data-en="Alzira, Valencia · Spain">Alzira, Valencia · España</p>
+      <h1>Ivan Carmona</h1>
+      <p class="tagline"
+         data-es="Desarrollador junior backend con base en <strong>Java / Spring Boot</strong>, microservicios y despliegue en <strong>AWS</strong>. En paralelo, me formo en <strong>pentesting</strong> y lo documento en público."
+         data-en="Junior backend developer focused on <strong>Java / Spring Boot</strong>, microservices and <strong>AWS</strong> deployment. On the side, I train in <strong>pentesting</strong> and document it in public.">
+        Desarrollador junior backend con base en <strong>Java / Spring Boot</strong>, microservicios y despliegue en <strong>AWS</strong>. En paralelo, me formo en <strong>pentesting</strong> y lo documento en público.
+      </p>
+      <p class="status"><span class="dot"></span>
+        <span data-es="Buscando mi primer puesto como desarrollador" data-en="Looking for my first developer role">Buscando mi primer puesto como desarrollador</span>
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#proyectos" data-es="Ver proyectos" data-en="See projects">Ver proyectos</a>
+        <a class="btn" href="https://github.com/guanaco1710" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/ivan-carmona-montoyo-98b362256" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos">
+      <h2><span class="mono hash">01</span> <span data-es="Proyectos" data-en="Projects">Proyectos</span></h2>
+      <div class="grid">
+
+        <article class="card featured">
+          <div class="card-top">
+            <h3>GymBook <span class="tag" data-es="TFG" data-en="Final project">TFG</span></h3>
+          </div>
+          <p data-es="Aplicación multiplataforma de gestión de gimnasios: reserva de clases, suscripciones, control de aforo y administración de usuarios."
+             data-en="Cross-platform gym management app: class booking, subscriptions, capacity control and user administration.">
+            Aplicación multiplataforma de gestión de gimnasios: reserva de clases, suscripciones, control de aforo y administración de usuarios.
+          </p>
+          <ul class="bullets">
+            <li data-es="Backend: API REST con Spring Boot y arquitectura hexagonal" data-en="Backend: Spring Boot REST API with hexagonal architecture">Backend: API REST con Spring Boot y arquitectura hexagonal</li>
+            <li data-es="Frontend: app Flutter" data-en="Frontend: Flutter app">Frontend: app Flutter</li>
+            <li data-es="Docker y CI/CD con GitHub Actions" data-en="Docker and CI/CD with GitHub Actions">Docker y CI/CD con GitHub Actions</li>
+          </ul>
+          <div class="chips"><span>Java</span><span>Spring Boot</span><span>Flutter</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span></div>
+          <div class="links">
+            <a href="https://github.com/guanaco1710/GymBook-backend-DB" target="_blank" rel="noopener">Backend ↗</a>
+            <a href="https://github.com/guanaco1710/GymBook-frontend" target="_blank" rel="noopener">Frontend ↗</a>
+          </div>
+        </article>
+
+        <article class="card featured">
+          <div class="card-top">
+            <h3>HybridVulnAI <span class="tag">Security</span></h3>
+          </div>
+          <p data-es="Escáner de red que combina nmap y nuclei con un modelo de IA para detectar CVEs y malas configuraciones, y generar un informe con recomendaciones en Markdown y PDF."
+             data-en="Network scanner that combines nmap and nuclei with an AI model to find CVEs and misconfigurations and produce a Markdown/PDF report with recommendations.">
+            Escáner de red que combina nmap y nuclei con un modelo de IA para detectar CVEs y malas configuraciones, y generar un informe con recomendaciones en Markdown y PDF.
+          </p>
+          <ul class="bullets">
+            <li data-es="Validación de objetivos: solo redes locales por defecto" data-en="Target validation: local networks only by default">Validación de objetivos: solo redes locales por defecto</li>
+            <li data-es="Proveedores de IA intercambiables (Anthropic, OpenAI, Gemini, Groq u Ollama en local)" data-en="Swappable AI providers (Anthropic, OpenAI, Gemini, Groq or local Ollama)">Proveedores de IA intercambiables (Anthropic, OpenAI, Gemini, Groq u Ollama en local)</li>
+            <li data-es="Cada hallazgo etiquetado por origen; los de solo IA se marcan para verificar" data-en="Every finding tagged by origin; AI-only findings flagged for manual check">Cada hallazgo etiquetado por origen; los de solo IA se marcan para verificar</li>
+            <li data-es="CI con cobertura de tests del 100 %" data-en="CI enforcing 100% test coverage">CI con cobertura de tests del 100 %</li>
+          </ul>
+          <div class="chips"><span>Python</span><span>nmap</span><span>nuclei</span><span>LLM APIs</span><span>Ollama</span></div>
+          <div class="links">
+            <a href="https://github.com/guanaco1710/HybridVulnAI" target="_blank" rel="noopener">Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Writeups <span class="tag">CTF / Labs</span></h3>
+          </div>
+          <p data-es="Colección de writeups de máquinas de HackMyVM y HackTheBox, con web filtrable generada automáticamente en cada push."
+             data-en="Collection of HackMyVM and HackTheBox machine writeups, with a filterable website rebuilt automatically on every push.">
+            Colección de writeups de máquinas de HackMyVM y HackTheBox, con web filtrable generada automáticamente en cada push.
+          </p>
+          <div class="chips"><span>Python</span><span>MkDocs</span><span>GitHub Actions</span></div>
+          <div class="links">
+            <a href="writeups/" data-es="Leer writeups →" data-en="Read writeups →">Leer writeups →</a>
+            <a href="https://github.com/guanaco1710/writeups" target="_blank" rel="noopener">Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Magna Steyr <span class="tag" data-es="Prácticas" data-en="Internship">Prácticas</span></h3>
+          </div>
+          <p data-es="Proyecto de web scraping para el departamento de IT: extracción automatizada de datos con Python y Selenium."
+             data-en="Web scraping project for the IT department: automated data extraction with Python and Selenium.">
+            Proyecto de web scraping para el departamento de IT: extracción automatizada de datos con Python y Selenium.
+          </p>
+          <div class="chips"><span>Python</span><span>Selenium</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- WRITEUPS -->
+    <section id="writeups">
+      <h2><span class="mono hash">02</span> Writeups</h2>
+      <div class="panel terminal">
+        <div class="term-bar"><i></i><i></i><i></i><span class="mono">~/writeups</span></div>
+        <div class="term-body mono">
+          <p><span class="prompt">$</span> ls plataformas/</p>
+          <p class="out">HackMyVM/  HackTheBox/  TryHackMe/  VulnHub/</p>
+          <p><span class="prompt">$</span> cat README.md | head -n 2</p>
+          <p class="out" data-es="Writeups escritos mientras aprendo pentesting. Solo máquinas retiradas, sin flags ni credenciales." data-en="Writeups written while learning pentesting. Retired machines only, no flags or credentials.">Writeups escritos mientras aprendo pentesting. Solo máquinas retiradas, sin flags ni credenciales.</p>
+        </div>
+        <div class="panel-foot">
+          <p data-es="Cada writeup incluye metadatos (plataforma, SO, dificultad, técnicas, CVEs) para filtrar y buscar. Contenido con licencia CC BY 4.0 y de uso exclusivamente educativo, en laboratorios autorizados."
+             data-en="Each writeup carries metadata (platform, OS, difficulty, techniques, CVEs) for filtering and search. Licensed CC BY 4.0, for educational use in authorized labs only.">
+            Cada writeup incluye metadatos (plataforma, SO, dificultad, técnicas, CVEs) para filtrar y buscar. Contenido con licencia CC BY 4.0 y de uso exclusivamente educativo, en laboratorios autorizados.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="writeups/" data-es="Abrir la web de writeups" data-en="Open the writeups site">Abrir la web de writeups</a>            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia">
+      <h2><span class="mono hash">03</span> <span data-es="Experiencia y formación" data-en="Experience & education">Experiencia y formación</span></h2>
+      <ol class="timeline">
+        <li>
+          <div class="when mono">GFT Technologies</div>
+          <h3 data-es="Prácticas · Desarrollo backend" data-en="Internship · Backend development">Prácticas · Desarrollo backend</h3>
+          <p data-es="Microservicios con Spring Boot desplegados en AWS, mensajería asíncrona con RabbitMQ y diseño guiado por el dominio (DDD)."
+             data-en="Spring Boot microservices deployed on AWS, asynchronous messaging with RabbitMQ and domain-driven design (DDD).">
+            Microservicios con Spring Boot desplegados en AWS, mensajería asíncrona con RabbitMQ y diseño guiado por el dominio (DDD).
+          </p>
+        </li>
+        <li>
+          <div class="when mono">Magna Steyr</div>
+          <h3 data-es="Prácticas · Departamento de IT" data-en="Internship · IT department">Prácticas · Departamento de IT</h3>
+          <p data-es="Automatización de extracción de datos web con Python y Selenium."
+             data-en="Web data extraction automation with Python and Selenium.">
+            Automatización de extracción de datos web con Python y Selenium.
+          </p>
+        </li>
+        <li>
+          <div class="when mono">2024 – <span data-es="actualidad" data-en="present">actualidad</span></div>
+          <h3 data-es="DAM · IES San Vicent Ferrer, Algemesí" data-en="DAM (Cross-platform App Development) · San Vicent Ferrer, Algemesí">DAM · San Vicent Ferrer, Algemesí</h3>
+          <p data-es="Ciclo superior de Desarrollo de Aplicaciones Multiplataforma." data-en="Higher vocational degree in Cross-platform Application Development.">Ciclo superior de Desarrollo de Aplicaciones Multiplataforma.</p>
+        </li>
+        <li>
+          <div class="when mono">2024</div>
+          <h3>Erasmus+ · WebWorkHouse, Cork (Ireland)</h3>
+          <p data-es="Movilidad europea de prácticas en Irlanda." data-en="European work placement in Ireland.">Movilidad europea de prácticas en Irlanda.</p>
+        </li>
+        <li>
+          <div class="when mono">2022 – 2024</div>
+          <h3 data-es="SMR · Centre Educatiu Xuquer, Alzira" data-en="SMR (Systems & Networks) · Centre Educatiu Xuquer, Alzira">SMR · Centre Educatiu Xuquer, Alzira</h3>
+          <p data-es="Ciclo medio de Sistemas Microinformáticos y Redes." data-en="Intermediate vocational degree in Microcomputer Systems and Networks.">Ciclo medio de Sistemas Microinformáticos y Redes.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2><span class="mono hash">04</span> Skills</h2>
+      <div class="skills">
+        <div><h4>Backend</h4><div class="chips"><span>Java</span><span>Spring Boot</span><span>Microservicios</span><span>DDD</span><span>Arquitectura hexagonal</span><span>RabbitMQ</span><span>PostgreSQL</span></div></div>
+        <div><h4>Frontend / Mobile</h4><div class="chips"><span>Flutter</span><span>Kotlin</span><span>Jetpack Compose</span></div></div>
+        <div><h4>DevOps / Cloud</h4><div class="chips"><span>AWS</span><span>Docker</span><span>GitHub Actions</span><span>CI/CD</span></div></div>
+        <div><h4>Security</h4><div class="chips"><span>Pentesting</span><span>nmap</span><span>nuclei</span><span>HackTheBox</span><span>HackMyVM</span></div></div>
+        <div><h4>Python</h4><div class="chips"><span>Selenium</span><span>Automatización</span><span>Scripting</span></div></div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+      <h2><span class="mono hash">05</span> <span data-es="Contacto" data-en="Contact">Contacto</span></h2>
+      <p data-es="¿Tienes una oferta o un proyecto en mente? Escríbeme por LinkedIn o échale un ojo a mi código en GitHub."
+         data-en="Have an opening or a project in mind? Message me on LinkedIn or take a look at my code on GitHub.">
+        ¿Tienes una oferta o un proyecto en mente? Escríbeme por LinkedIn o échale un ojo a mi código en GitHub.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.linkedin.com/in/ivan-carmona-montoyo-98b362256" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/guanaco1710" target="_blank" rel="noopener">GitHub</a>
+        <!-- Si quieres añadir tu email: <a class="btn" href="mailto:TU_EMAIL">Email</a> -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span class="mono">© <span id="year"></span> Ivan Carmona</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
